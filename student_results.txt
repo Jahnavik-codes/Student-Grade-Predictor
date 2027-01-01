@@ -1,0 +1,16 @@
+
+Student Name: jahnavi
+Total Marks: 200
+Average Marks: 40.0
+Grade: D
+-----------------------
+Student Name: jahnavi
+Total Marks: 200
+Average Marks: 40.0
+Grade: D
+-----------------------
+Name: jaanu
+Total: 269
+Average: 53.8
+Grade: D
+-------------------
